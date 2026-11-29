@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # TicketAssist — Agent de gestion des tickets IT
 
 Qualification automatique, priorité explicable, orientation vers les équipes et suivi des tickets avec validation humaine.
@@ -361,4 +361,4 @@ Pour GitHub, conserver à la racine les dossiers `.github/` et `.streamlit/` ain
 **Mehdi Benjelloun** et **Oussama Kamil**. La répartition des livrables et les étapes de remise sont documentées dans le [dossier de lancement](DOSSIER-LANCEMENT.md).
 
 Le code et la documentation sont distribués sous [licence MIT](LICENSE). Le corpus Zenodo adapté conserve sa [licence CC BY 4.0](data/reel/README.md).
->>>>>>> 8192092 (added new file)
+
