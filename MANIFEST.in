@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 include PROVENANCE.md DOSSIER-LANCEMENT.md .pre-commit-config.yaml README.md CHANGELOG.md LIVRAISON.md MIGRATION.md requirements*.txt pytest.ini Makefile Dockerfile compose.yaml .dockerignore .env.example .gitignore
+=======
+include LICENSE PROVENANCE.md DOSSIER-LANCEMENT.md .pre-commit-config.yaml README.md CHANGELOG.md LIVRAISON.md MIGRATION.md requirements*.txt pytest.ini Makefile Dockerfile compose.yaml .dockerignore .env.example .gitignore
+>>>>>>> 8192092 (added new file)
 recursive-include ticket_agent *.py
 recursive-include api *.py
 recursive-include ui *.py

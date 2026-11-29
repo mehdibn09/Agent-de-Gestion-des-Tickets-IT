@@ -27,4 +27,8 @@ Répartition de référence : Mehdi Benjelloun, cadrage/API/interface/documentat
 
 ## Suite
 
+<<<<<<< HEAD
 Obtenir les données réelles autorisées, faire relire les annotations et la matrice, vérifier les environnements Windows et Docker, exécuter la CI sur le dépôt propre, puis préparer la démonstration et une release v1.0.0.
+=======
+Faire relire les annotations de l’échantillon réel et la matrice, obtenir l’accord de l’encadrant sur le périmètre puis lancer la CI sur GitHub.
+>>>>>>> 8192092 (added new file)

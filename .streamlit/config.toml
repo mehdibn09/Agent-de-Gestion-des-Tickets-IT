@@ -1,7 +1,22 @@
 [theme]
 base = "light"
+<<<<<<< HEAD
 primaryColor = "#176b87"
 [server]
 headless = true
 [browser]
 gatherUsageStats = false
+=======
+primaryColor = "#126b77"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#edf3f8"
+textColor = "#192d41"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+>>>>>>> 8192092 (added new file)

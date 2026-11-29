@@ -1,0 +1,101 @@
+id,titre,description,categorie,famille,id_source,categorie_source,extrait_source,source
+zenodo-1030,Demande de support 1030,Demande d’autorisation sur le lecteur R.,acces,zenodo-7648117-1030,1030,Fileservice,R Drive Permission,10.5281/zenodo.7648117
+zenodo-979,Demande de support 979,Créer un nouveau compte.,acces,zenodo-7648117-979,979,Active Directory,New account,10.5281/zenodo.7648117
+zenodo-1236,Demande de support 1236,Réinitialiser Okta Verify.,acces,zenodo-7648117-1236,1236,Software,Okta Verify Reset,10.5281/zenodo.7648117
+zenodo-1162,Demande de support 1162,OneDrive redemande sans cesse de me connecter et bloque les documents en cours.,acces,zenodo-7648117-1162,1162,O365,One Drive constantly asks me to sign in again. blocking access to the documents Im working on.,10.5281/zenodo.7648117
+zenodo-1051,Demande de support 1051,Je ne parviens pas à accéder à ma messagerie.,acces,zenodo-7648117-1051,1051,O365,no accede a el mail,10.5281/zenodo.7648117
+zenodo-1430,Demande de support 1430,Configurer un compte Windows et les services associés.,acces,zenodo-7648117-1430,1430,Active Directory,[TICKET ID] - Configure Windows account and additional services for [NAME] ([COMPANY]; [LOCATION]) (Order Request ID [TICKET ID]),10.5281/zenodo.7648117
+zenodo-1403,Demande de support 1403,Il me faut un accès aux dossiers du serveur.,acces,zenodo-7648117-1403,1403,Fileservice,Acesso Pastas do Servidor,10.5281/zenodo.7648117
+zenodo-1400,Demande de support 1400,Impossible d’accéder à mon ordinateur.,acces,zenodo-7648117-1400,1400,Active Directory,[NAME] não consegue acessar seu computador,10.5281/zenodo.7648117
+zenodo-711,Demande de support 711,Retirer un droit d’accès au partage de fichiers.,acces,zenodo-7648117-711,711,Fileservice,Remove File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),10.5281/zenodo.7648117
+zenodo-1201,Demande de support 1201,J’ai reçu un avis de blocage BitLocker.,acces,zenodo-7648117-1201,1201,Software,BitLocker lockout notice - [NAME],10.5281/zenodo.7648117
+zenodo-1265,Demande de support 1265,Annuler un compte utilisateur et ses accès.,acces,zenodo-7648117-1265,1265,Active Directory,Cancelamento Usuário e Acessos [NAME],10.5281/zenodo.7648117
+zenodo-1447,Demande de support 1447,Le compte utilisateur est bloqué.,acces,zenodo-7648117-1447,1447,Active Directory,usu�rio��bloqueado,10.5281/zenodo.7648117
+zenodo-1045,Demande de support 1045,Il me manque mes identifiants Citrix.,acces,zenodo-7648117-1045,1045,Software,Citrix credentials missing,10.5281/zenodo.7648117
+zenodo-952,Demande de support 952,J’ai oublié le code de mon iPhone.,acces,zenodo-7648117-952,952,Support general,Forgotten iPhone Passcode,10.5281/zenodo.7648117
+zenodo-788,Demande de support 788,Le compte Active Directory se désactive à plusieurs reprises.,acces,zenodo-7648117-788,788,Active Directory,[NAME] AD account keeps getting disabled,10.5281/zenodo.7648117
+zenodo-970,Demande de support 970,La connexion au compte Microsoft échoue.,acces,zenodo-7648117-970,970,Active Directory,[NAME] MS Account Login failure,10.5281/zenodo.7648117
+zenodo-128,Demande de support 128,Demande d’accès à une boîte aux lettres partagée.,acces,zenodo-7648117-128,128,O365,Zugriff auf die Shared Mailbox [EMAIL],10.5281/zenodo.7648117
+zenodo-1420,Demande de support 1420,Créer une nouvelle unité d’organisation.,acces,zenodo-7648117-1420,1420,Active Directory,Please create new OU West,10.5281/zenodo.7648117
+zenodo-1215,Demande de support 1215,J’ai besoin d’accéder aux dossiers de la messagerie.,acces,zenodo-7648117-1215,1215,O365,necesito acceso a las carpetas del email,10.5281/zenodo.7648117
+zenodo-1227,Demande de support 1227,Il me faut le mot de passe du Wi-Fi pour des visiteurs.,acces,zenodo-7648117-1227,1227,Support general,senha Wifi para visitante (consultores) da [COMPANY],10.5281/zenodo.7648117
+zenodo-1217,Demande de support 1217,Ajouter un membre à la liste de diffusion de l’équipe.,acces,zenodo-7648117-1217,1217,O365,Add member to [COMPANY] Leadership Team email distribution list,10.5281/zenodo.7648117
+zenodo-1212,Demande de support 1212,Accéder à la boîte de réception.,acces,zenodo-7648117-1212,1212,O365,Zugriff eMail Postfach,10.5281/zenodo.7648117
+zenodo-705,Demande de support 705,La vérification d’authentification de Pushmail ne fonctionne pas.,acces,zenodo-7648117-705,705,Software,Pushmail[LOCATION]Verify for authentification does not work -,10.5281/zenodo.7648117
+zenodo-829,Demande de support 829,J’ai besoin de réinitialiser mon mot de passe.,acces,zenodo-7648117-829,829,Active Directory,password reset,10.5281/zenodo.7648117
+zenodo-954,Demande de support 954,J’ai besoin du droit de supprimer des fichiers sur le lecteur partagé pour compléter des requêtes Access.,acces,zenodo-7648117-954,954,Fileservice,Please give me permission on the J drive [FOLDER] to delete files so that I can append queries in Access,10.5281/zenodo.7648117
+zenodo-1433,Demande de support 1433,L’utilisateur ne peut plus entrer dans son compte verrouillé.,acces,zenodo-7648117-1433,1433,Active Directory,User [EMAIL] locked out,10.5281/zenodo.7648117
+zenodo-746,Demande de support 746,Impossible de se connecter avec Okta.,acces,zenodo-7648117-746,746,Software,Anmeldung via okta funktioniert nicht,10.5281/zenodo.7648117
+zenodo-751,Demande de support 751,Supprimer un droit d’accès à la boîte partagée.,acces,zenodo-7648117-751,751,O365,Zugriff auf shared Mailbox bitte löschen,10.5281/zenodo.7648117
+zenodo-864,Demande de support 864,Je n’arrive pas à me connecter à l’intranet.,acces,zenodo-7648117-864,864,Support general,Kann sich im [COMPANY] Intranet nicht anmelden,10.5281/zenodo.7648117
+zenodo-633,Demande de support 633,Demande de nouvelle inscription à Okta.,acces,zenodo-7648117-633,633,Software,New Okta Registration,10.5281/zenodo.7648117
+zenodo-877,Demande de support 877,J’ai besoin d’accéder à Microsoft Teams.,acces,zenodo-7648117-877,877,O365,Access to MS Teams,10.5281/zenodo.7648117
+zenodo-1184,Demande de support 1184,Mettre à jour RStudio.,logiciel,zenodo-7648117-1184,1184,Software,Update Rstudio,10.5281/zenodo.7648117
+zenodo-1018,Demande de support 1018,Installer Parallels.,logiciel,zenodo-7648117-1018,1018,Software,Instalação Parallels,10.5281/zenodo.7648117
+zenodo-1379,Demande de support 1379,Effectuer une nouvelle installation des applications de travail BlackBerry.,logiciel,zenodo-7648117-1379,1379,Support general,New installation of Blackberry work apps,10.5281/zenodo.7648117
+zenodo-1026,Demande de support 1026,Le calendrier Outlook ne s’affiche pas.,logiciel,zenodo-7648117-1026,1026,O365,Outlook Calendar not viewable,10.5281/zenodo.7648117
+zenodo-1335,Demande de support 1335,Je rencontre un problème avec Skype et OneNote.,logiciel,zenodo-7648117-1335,1335,O365,Skype and OneNote issue,10.5281/zenodo.7648117
+zenodo-1150,Demande de support 1150,J’ai besoin d’une installation de logiciel.,logiciel,zenodo-7648117-1150,1150,Software,Software Installation,10.5281/zenodo.7648117
+zenodo-1325,Demande de support 1325,Skype ne fonctionne plus sur plusieurs ordinateurs.,logiciel,zenodo-7648117-1325,1325,O365,Skype not working in Several computers,10.5281/zenodo.7648117
+zenodo-1337,Demande de support 1337,Skype Entreprise ne fonctionne pas.,logiciel,zenodo-7648117-1337,1337,O365,Skype for Business does not work,10.5281/zenodo.7648117
+zenodo-1097,Demande de support 1097,Je rencontre des problèmes dans Outlook.,logiciel,zenodo-7648117-1097,1097,O365,Problemas Outlook,10.5281/zenodo.7648117
+zenodo-936,Demande de support 936,Je n’arrive pas à supprimer un fichier dans Access pour mettre l’inventaire à jour.,logiciel,zenodo-7648117-936,936,Support general,Can not delete a file in Access so I can update inventory,10.5281/zenodo.7648117
+zenodo-772,Demande de support 772,Les fichiers ouverts depuis Outlook ou le lecteur partagé mettent quatre à cinq minutes à s’ouvrir.,logiciel,zenodo-7648117-772,772,O365,Files from Outlook/Shared drive taking 4-5 minutes to open,10.5281/zenodo.7648117
+zenodo-1204,Demande de support 1204,Installer la suite R.,logiciel,zenodo-7648117-1204,1204,Software,Install R Suite,10.5281/zenodo.7648117
+zenodo-1274,Demande de support 1274,J’ai besoin du logiciel Extech RHT10.,logiciel,zenodo-7648117-1274,1274,Software,Need to have Extech RHT10 Software Installed,10.5281/zenodo.7648117
+zenodo-1170,Demande de support 1170,Installer le programme nécessaire pour accéder à mon compte bancaire.,logiciel,zenodo-7648117-1170,1170,Software,instalar o programa para acessar a conta do [BANK],10.5281/zenodo.7648117
+zenodo-329,Demande de support 329,Configurer une boîte de messagerie avec des alias.,logiciel,zenodo-7648117-329,329,O365,neues Postfach mit Alias E-Mailadressen einrichten,10.5281/zenodo.7648117
+zenodo-1266,Demande de support 1266,Je souhaite installer Visio.,logiciel,zenodo-7648117-1266,1266,O365,Instalação do Visio,10.5281/zenodo.7648117
+zenodo-585,Demande de support 585,Créer une boîte aux lettres partagée.,logiciel,zenodo-7648117-585,585,O365,please create shared mailbox.,10.5281/zenodo.7648117
+zenodo-870,Demande de support 870,Je ne peux pas ouvrir les fichiers PDF.,logiciel,zenodo-7648117-870,870,Software,no puede abrir archivos pdf,10.5281/zenodo.7648117
+zenodo-985,Demande de support 985,Installer Google Earth et BaseCamp.,logiciel,zenodo-7648117-985,985,Software,instalacion de google earth y basecamp,10.5281/zenodo.7648117
+zenodo-1101,Demande de support 1101,Installer le logiciel BarTender.,logiciel,zenodo-7648117-1101,1101,Software,[TICKET ID] - Instalar programa BarTender. Rückmeldungen erforderlich.,10.5281/zenodo.7648117
+zenodo-1385,Demande de support 1385,Problème à l’ouverture de CV au format Word.,logiciel,zenodo-7648117-1385,1385,O365,Opening Word (doc/docx) Resumes from[LOCATION]MS Word Issue,10.5281/zenodo.7648117
+zenodo-1259,Demande de support 1259,Mes contacts ne s’affichent pas dans BlackBerry Work.,logiciel,zenodo-7648117-1259,1259,Support general,no aparecen contactos en blackberry work,10.5281/zenodo.7648117
+zenodo-1007,Demande de support 1007,Les PDF s’ouvrent dans WordPad et deviennent illisibles.,logiciel,zenodo-7648117-1007,1007,Software,archivos pdf pasan a wordpad y no se pueden leer,10.5281/zenodo.7648117
+zenodo-933,Demande de support 933,Un message indique que McAfee est désactivé sur l’ordinateur.,logiciel,zenodo-7648117-933,933,Software,Error message showing McAfee security is off of computer,10.5281/zenodo.7648117
+zenodo-10315,Demande de support 10315,J’ai besoin d’installer Microsoft Teams sur mon poste.,logiciel,zenodo-7648117-10315,10315,Software,Preciso da instalação do Microsoft Teams em meu computador. Preciso da instalação do Microsoft Teams em meu computador.,10.5281/zenodo.7648117
+zenodo-1083,Demande de support 1083,Je dois réinstaller l’outil de capture d’écran.,logiciel,zenodo-7648117-1083,1083,Software,Need to reinstall snipping tool,10.5281/zenodo.7648117
+zenodo-1013,Demande de support 1013,XFlow n’affiche pas les factures que je cherche à traiter.,logiciel,zenodo-7648117-1013,1013,Software,XFlow not displaying invoices  that I am trying to code,10.5281/zenodo.7648117
+zenodo-868,Demande de support 868,L’icône du portail de services est absente.,logiciel,zenodo-7648117-868,868,Support general,Sem icone do Service Portal,10.5281/zenodo.7648117
+zenodo-883,Demande de support 883,Les performances de Skype varient.,logiciel,zenodo-7648117-883,883,O365,Inconsistent Performance on Skype,10.5281/zenodo.7648117
+zenodo-1145,Demande de support 1145,Impossible d’envoyer le courrier électronique au destinataire indiqué.,logiciel,zenodo-7648117-1145,1145,O365,Unable to send email to [URL],10.5281/zenodo.7648117
+zenodo-665,Demande de support 665,Créer une nouvelle liste de diffusion.,logiciel,zenodo-7648117-665,665,O365,New Email List,10.5281/zenodo.7648117
+zenodo-944,Demande de support 944,Je n’arrive pas à installer les applications sur les nouveaux appareils.,logiciel,zenodo-7648117-944,944,Support general,New devices installed cant install apps,10.5281/zenodo.7648117
+zenodo-1360,Demande de support 1360,Installer une imprimante.,materiel,zenodo-7648117-1360,1360,Computer-Services,Instalação Impressora,10.5281/zenodo.7648117
+zenodo-1208,Demande de support 1208,Le téléphone de bureau fonctionne mal pour les appels entrants et sortants.,materiel,zenodo-7648117-1208,1208,Support general,desk phone not working properly for calls to and from [ADDRESS] office,10.5281/zenodo.7648117
+zenodo-1310,Demande de support 1310,L’imprimante d’étiquettes pose problème.,materiel,zenodo-7648117-1310,1310,Computer-Services,Problemas con la impresora de etiquetas,10.5281/zenodo.7648117
+zenodo-1061,Demande de support 1061,Le téléphone reste muet.,materiel,zenodo-7648117-1061,1061,Support general,Telefone está mudo,10.5281/zenodo.7648117
+zenodo-1303,Demande de support 1303,Je ne peux pas imprimer sur le nouveau copieur.,materiel,zenodo-7648117-1303,1303,Computer-Services,Cannot print to new copier in [LOCATION],10.5281/zenodo.7648117
+zenodo-1365,Demande de support 1365,Installer une nouvelle imprimante au bureau.,materiel,zenodo-7648117-1365,1365,Computer-Services,Install new printer in [NAME]s office,10.5281/zenodo.7648117
+zenodo-920,Demande de support 920,Reconfigurer mon téléphone professionnel.,materiel,zenodo-7648117-920,920,Support general,reconfiguración de mi teléfono corporativo.,10.5281/zenodo.7648117
+zenodo-1066,Demande de support 1066,Remplacer le film de protection du téléphone.,materiel,zenodo-7648117-1066,1066,Support general,reemplazo lamina protectora de telefono,10.5281/zenodo.7648117
+zenodo-1014,Demande de support 1014,Mettre à jour les noms figurant sur le copieur.,materiel,zenodo-7648117-1014,1014,Computer-Services,Update names on the [LOCATION] Copier,10.5281/zenodo.7648117
+zenodo-994,Demande de support 994,L’imprimante Brother affiche un message demandant de remplacer une pièce du tambour.,materiel,zenodo-7648117-994,994,Computer-Services,Imprersora Brother [DEVICE] arroja error . en visor dice sustitui piezas y abajo dive tambor,10.5281/zenodo.7648117
+zenodo-6661,Demande de support 6661,L’imprimante est indisponible depuis mon poste.,materiel,zenodo-7648117-6661,6661,Computer-Services,pROBLEMAS[LOCATION]IMPRENSSORABom dia.       A impressora não esta disponivel na minha maquina,10.5281/zenodo.7648117
+zenodo-798,Demande de support 798,Le scanner partagé pose problème.,materiel,zenodo-7648117-798,798,Computer-Services,Problemas en scanner compartido,10.5281/zenodo.7648117
+zenodo-917,Demande de support 917,Installer une imprimante multifonction.,materiel,zenodo-7648117-917,917,Computer-Services,Instalación de impresora multifuncional [LOCATION],10.5281/zenodo.7648117
+zenodo-1059,Demande de support 1059,Je souhaite installer un scanner.,materiel,zenodo-7648117-1059,1059,Computer-Services,Instalar scanner,10.5281/zenodo.7648117
+zenodo-808,Demande de support 808,L’imprimante fonctionne mal.,materiel,zenodo-7648117-808,808,Computer-Services,Printer doesn`t work correctly,10.5281/zenodo.7648117
+zenodo-1256,Demande de support 1256,Il faut changer les ordinateurs du bureau.,materiel,zenodo-7648117-1256,1256,Support general,Cambios de PC [NAME] y [NAME] oficina a [LOCATION],10.5281/zenodo.7648117
+zenodo-1167,Demande de support 1167,Je souhaite changer de téléphone.,materiel,zenodo-7648117-1167,1167,Support general,switch phones,10.5281/zenodo.7648117
+zenodo-11518,Demande de support 11518,Installer l’imprimante Sharp sur mon portable.,materiel,zenodo-7648117-11518,11518,Computer-Services,ImpressoraBom dia.    Preciso da instalacao da impressora SHARP em meu laptop.    GRato.,10.5281/zenodo.7648117
+zenodo-1280,Demande de support 1280,La numérisation pose problème.,materiel,zenodo-7648117-1280,1280,Computer-Services,scanning problems,10.5281/zenodo.7648117
+zenodo-823,Demande de support 823,Je ne peux pas imprimer.,materiel,zenodo-7648117-823,823,Computer-Services,no puede imprimir,10.5281/zenodo.7648117
+zenodo-1391,Demande de support 1391,Configurer un nouveau téléphone portable.,materiel,zenodo-7648117-1391,1391,Support general,Setup new cell phone for [NAME],10.5281/zenodo.7648117
+zenodo-867,Demande de support 867,L’imprimante nécessite un réglage.,materiel,zenodo-7648117-867,867,Computer-Services,Ajuste de impressora,10.5281/zenodo.7648117
+zenodo-1288,Demande de support 1288,Problème avec l’imprimante Zebra.,materiel,zenodo-7648117-1288,1288,Computer-Services,problema com a impressora zebra na semente básica,10.5281/zenodo.7648117
+zenodo-1173,Demande de support 1173,Demande d’un nouveau téléphone.,materiel,zenodo-7648117-1173,1173,Support general,new phone,10.5281/zenodo.7648117
+zenodo-8983,Demande de support 8983,Pouvez-vous réserver une adresse DHCP pour une imprimante ?,reseau,zenodo-7648117-8983,8983,Support general,reserva DHCPPoderia fazer uma reserva no DHCP? [LOCATION][MAC_ADDRESS]  é uma impressora.,10.5281/zenodo.7648117
+zenodo-1132,Demande de support 1132,Ma demande porte sur la connexion Internet de l’entreprise.,reseau,zenodo-7648117-1132,1132,Support general,Conexão Internet [COMPANY],10.5281/zenodo.7648117
+zenodo-1233,Demande de support 1233,J’ai besoin de l’itinérance internationale.,reseau,zenodo-7648117-1233,1233,Support general,Roaming Internacional,10.5281/zenodo.7648117
+zenodo-1197,Demande de support 1197,J’ai du mal à me connecter à l’imprimante réseau.,reseau,zenodo-7648117-1197,1197,Computer-Services,trouble connecting to network printer,10.5281/zenodo.7648117
+zenodo-1229,Demande de support 1229,Ma demande concerne Internet sur un téléphone mobile.,reseau,zenodo-7648117-1229,1229,Support general,Internet Celular,10.5281/zenodo.7648117
+zenodo-1186,Demande de support 1186,La supervision signale qu’une liaison de site à site vient de tomber.,reseau,zenodo-7648117-1186,1186,Support general,check_mk SD Hostalarm: ([SERVER]) [COMPANY] LS Site2Site[LOCATION]- UP -> DOWN,10.5281/zenodo.7648117
+zenodo-1010,Demande de support 1010,Outlook et la connexion Internet sont tous deux indisponibles.,reseau,zenodo-7648117-1010,1010,O365,[NAME]. [NAME] experiencing no Outlook. no Internet,10.5281/zenodo.7648117
+zenodo-856,Demande de support 856,Impossible de se connecter à Internet à domicile par câble.,reseau,zenodo-7648117-856,856,Support general,Unable to connect to home internet via cable,10.5281/zenodo.7648117
+zenodo-851,Demande de support 851,Ma demande concerne le Wi-Fi mobile.,reseau,zenodo-7648117-851,851,Support general,Mobile WiFi,10.5281/zenodo.7648117
+zenodo-60,Demande de support 60,Accéder à un site par VPN.,reseau,zenodo-7648117-60,60,Support general,Zugriff au [URL] über VPN,10.5281/zenodo.7648117
+zenodo-814,Demande de support 814,La connexion VPN se coupe.,reseau,zenodo-7648117-814,814,Support general,desconexion del VPN,10.5281/zenodo.7648117
+zenodo-1258,Demande de support 1258,J’ai des difficultés à me connecter au réseau de l’entreprise.,reseau,zenodo-7648117-1258,1258,Support general,Problemas para conectar a la red [COMPANY]ernal,10.5281/zenodo.7648117
+zenodo-1353,Demande de support 1353,L’iPad ne se connecte plus au réseau mobile de l’entreprise.,reseau,zenodo-7648117-1353,1353,Support general,iPad will not connect to [COMPANY]_Mobile anymore.,10.5281/zenodo.7648117

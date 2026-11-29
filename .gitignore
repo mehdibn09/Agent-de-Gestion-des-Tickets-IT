@@ -17,3 +17,9 @@ htmlcov/
 var/
 *.sqlite3*
 models/*.joblib
+<<<<<<< HEAD
+=======
+
+# Obsolete packaging copy
+/pyproject
+>>>>>>> 8192092 (added new file)

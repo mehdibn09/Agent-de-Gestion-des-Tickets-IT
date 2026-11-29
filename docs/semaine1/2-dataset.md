@@ -2,18 +2,32 @@
 
 **Rédacteur responsable : Oussama Kamil** · Relecteur : Mehdi Benjelloun · Annotations et droits à relire avant remise.
 
+<<<<<<< HEAD
 ### 2.1 Description du corpus disponible
+=======
+### 2.1 Corpus disponible
+
+L’évaluation externe utilise 100 demandes réelles issues de Zenodo et adaptées en français. Le CSV, les références d’origine et la licence CC BY 4.0 figurent dans `data/reel/`. Le tableau décrit le corpus simulé de démonstration.
+>>>>>>> 8192092 (added new file)
 
 | Rubrique | Réponse |
 | --- | --- |
 | Nom et source | TicketAssist Démonstration ; fichiers locaux `data/train.csv`, `validation.csv`, `test.csv`, `hors_domaine.csv` |
 | Producteur | Données simulées préparées pour ce projet avec assistance IA ; aucun export d’un organisme tiers |
 | Volume | 160 tickets d’entraînement, 32 de validation, 40 de test et 12 demandes hors domaine |
+<<<<<<< HEAD
 | Échantillon de remise | `data/sample/tickets_exemple.csv` : 100 lignes, 25 par catégorie, 17,047 octets UTF-8 |
 | Structure | CSV : `id`, `titre`, `description`, `categorie`, `famille`, `source` ; le modèle utilise uniquement la description |
 | Langue et période | Français ; aucune période d’observation réelle ; corpus préparé pour la livraison de novembre 2026 |
 | Droits | Pas de contenu tiers repris ; licence de diffusion à arrêter par le binôme. Tout futur export réel exige une autorisation préalable |
 | Données personnelles | Aucune identité, coordonnée, adresse interne ou secret réel dans les CSV joints |
+=======
+| Échantillon de démonstration | `data/sample/tickets_exemple.csv` : 100 lignes, 25 par catégorie, 17,047 octets UTF-8 |
+| Structure | CSV : `id`, `titre`, `description`, `categorie`, `famille`, `source` ; le modèle utilise uniquement la description |
+| Langue et période | Français ; aucune période d’observation réelle ; corpus préparé pour la livraison de novembre 2026 |
+| Droits | Échantillon Zenodo sous CC BY 4.0. Code livré sous MIT. |
+| Données personnelles | Corpus de démonstration simulé. Extraits Zenodo anonymisés à la source, avec masquages complémentaires. |
+>>>>>>> 8192092 (added new file)
 | Emplacement complet | Dossier `data/` du projet ; aucune source distante requise pour le prototype |
 
 ### 2.2 Qualité constatée
@@ -34,11 +48,19 @@ La redondance des motifs et le vocabulaire commun à des données rédigées sel
 
 **Source cible :** obtenir auprès d’un support volontaire un export autorisé, anonymisé avant publication et annoté dans les quatre catégories. Ni l’accord ni l’accès à cet export ne sont acquis. Retirer les identités, coordonnées, secrets et informations internes ; conserver la preuve des droits d’usage.
 
+<<<<<<< HEAD
 **Repli disponible :** CSV simulés joints, accessibles localement sans lien externe. Ils permettent la démonstration complète, mais font perdre la représentativité métier et **ne remplissent pas l’exigence d’un échantillon réel**. Ce point requiert des données autorisées ou une dérogation explicite avant validation académique finale.
 
 ### 2.5 Jeu de test, indicateurs et résultats observés
 
 Le test comporte **40 tickets**, dix par catégorie, séparés du train et de la validation ; les réponses attendues sont les catégories rédigées dans les CSV avec assistance IA. Oussama et Mehdi doivent les relire contradictoirement. Les **12 demandes hors domaine** mesurent les abstentions. Les **93 tests logiciels**, distincts de ces observations statistiques, couvrent notamment règles, API, droits, transitions, concurrence et interface.
+=======
+**Échantillon disponible.** Les 100 tickets Zenodo sont évalués séparément du corpus de démonstration. L’acceptation de ce corpus public adapté en français reste à confirmer avec l’encadrant.
+
+### 2.5 Jeu de test, indicateurs et résultats observés
+
+Le test comporte **40 tickets**, dix par catégorie, séparés du train et de la validation ; les réponses attendues sont les catégories rédigées dans les CSV avec assistance IA. Oussama et Mehdi doivent les relire contradictoirement. Les **12 demandes hors domaine** mesurent les abstentions. Les **99 tests logiciels**, distincts de ces observations statistiques, couvrent notamment règles, API, droits, transitions, concurrence et interface.
+>>>>>>> 8192092 (added new file)
 
 | Indicateur | Résultat local | Interprétation |
 | --- | --- | --- |
@@ -50,4 +72,8 @@ Le test comporte **40 tickets**, dix par catégorie, séparés du train et de la
 
 Preuves : `models/metrics.json`, `models/diagnostic.json`, `models/courbe_seuil.csv`, `docs/validation-locale.txt`. La courbe de seuil utilise la validation, pas le test. Une description de moniteur avec des lignes verticales est classée logiciel au lieu de matériel : cet échec est conservé dans le diagnostic, sans réécriture du test pour le masquer.
 
+<<<<<<< HEAD
 **Contrôle de préparation :** corpus simulé, échantillon et protocole disponibles. **Validation attendue :** relecture des annotations, droits/licence et échantillon réel ou dérogation.
+=======
+Le test externe donne 52 classifications correctes sur 100 avant abstention et 24 sur 38 parmi les propositions au seuil de 0,45. Les résultats figurent dans `models/metrics_reel.json`. La relecture des annotations locales reste à faire.
+>>>>>>> 8192092 (added new file)

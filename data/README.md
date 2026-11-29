@@ -2,7 +2,11 @@
 
 ## Provenance
 
+<<<<<<< HEAD
 Tous les CSV fournis sont des **données simulées créées pour ce projet avec assistance IA**. Aucun historique réel, aucune identité ni donnée d’entreprise n’est utilisé. Ne pas les présenter comme un export de l’EMSI ou d’un service support. Les catégories et formulations demandent une revue humaine avant une évaluation académique finale.
+=======
+Les quatre CSV de démonstration à la racine de ce dossier sont simulés. `reel/tickets_zenodo.csv` contient 100 tickets réels anonymisés et adaptés en français pour l’évaluation. [Provenance, préparation et licence](reel/README.md)
+>>>>>>> 8192092 (added new file)
 
 | Jeu | Lignes | Usage |
 | --- | --- | --- |
@@ -26,4 +30,8 @@ Les familles du jeu train sont exclusivement dans train. Aucune famille ni descr
 
 L’évaluation CLI refuse un test identique aux fichiers d’apprentissage et toute réutilisation de leurs textes normalisés ou familles. Elle ne détecte pas toutes les paraphrases ; la revue de séparation demeure nécessaire.
 
+<<<<<<< HEAD
 **Exigence du cours :** un échantillon réel n’est pas fourni ici. Ce point bloque une déclaration de conformité totale au dossier de lancement, sauf dérogation explicite de l’enseignant.
+=======
+Pour la remise, faire relire les annotations locales et confirmer l’acceptation de l’échantillon public auprès de l’encadrant.
+>>>>>>> 8192092 (added new file)

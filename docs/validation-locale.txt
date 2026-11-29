@@ -96,3 +96,17 @@ TOTAL                          561     15    97%
 1 empty file skipped.
 Required test coverage of 85% reached. Total coverage: 97.33%
 93 passed, 253 warnings in 19.91s
+<<<<<<< HEAD
+=======
+
+Recette Windows du 29 novembre 2026
+- Python 3.11.9. pytest : 99 tests réussis, couverture 97,16 % sur ticket_agent, api et ui.client.
+- Ruff : succès. mypy : succès sur 22 fichiers.
+- Évaluation externe : 100 demandes réelles adaptées en français, exactitude brute 52 %, F1 macro 0,504.
+- À 0,45 : 62 abstentions, 24 classifications correctes parmi 38 propositions.
+- Données et droits : data/reel/README.md. Métriques : models/metrics_reel.json.
+- Docker Compose : API et interface saines après reconstruction. Interface HTTP 200 sur 18503.
+- API sur 18003 : analyse Wi-Fi authentifiée, catégorie réseau, priorité P1 et escalade.
+- Port API invalide : erreur de saisie affichée dans Streamlit.
+- Distribution source et roue construites. Licence MIT vérifiée dans les métadonnées. CLI de la roue vérifiée hors du dépôt.
+>>>>>>> 8192092 (added new file)

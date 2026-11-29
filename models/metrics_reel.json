@@ -1,0 +1,106 @@
+{
+  "n_test": 100,
+  "threshold": 0.45,
+  "accuracy_brute": 0.52,
+  "f1_macro_brut": 0.5039969249999041,
+  "couverture": 0.38,
+  "abstentions": 62,
+  "accuracy_acceptee": 0.631578947368421,
+  "classes": [
+    "acces",
+    "logiciel",
+    "materiel",
+    "reseau"
+  ],
+  "matrice_confusion": [
+    [
+      22,
+      2,
+      2,
+      5
+    ],
+    [
+      11,
+      13,
+      3,
+      5
+    ],
+    [
+      6,
+      5,
+      9,
+      4
+    ],
+    [
+      4,
+      1,
+      0,
+      8
+    ]
+  ],
+  "par_classe": {
+    "acces": {
+      "precision": 0.5116279069767442,
+      "recall": 0.7096774193548387,
+      "f1-score": 0.5945945945945946,
+      "support": 31.0
+    },
+    "logiciel": {
+      "precision": 0.6190476190476191,
+      "recall": 0.40625,
+      "f1-score": 0.49056603773584906,
+      "support": 32.0
+    },
+    "materiel": {
+      "precision": 0.6428571428571429,
+      "recall": 0.375,
+      "f1-score": 0.47368421052631576,
+      "support": 24.0
+    },
+    "reseau": {
+      "precision": 0.36363636363636365,
+      "recall": 0.6153846153846154,
+      "f1-score": 0.45714285714285713,
+      "support": 13.0
+    },
+    "accuracy": 0.52,
+    "macro avg": {
+      "precision": 0.5342922581294675,
+      "recall": 0.5265780086848635,
+      "f1-score": 0.5039969249999041,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.5582583308164704,
+      "recall": 0.52,
+      "f1-score": 0.5144182383546831,
+      "support": 100.0
+    }
+  },
+  "par_longueur": {
+    "court": {
+      "n": 85,
+      "accuracy": 0.5294117647058824
+    },
+    "long": {
+      "n": 15,
+      "accuracy": 0.4666666666666667
+    }
+  },
+  "limite": "Résultats propres au corpus évalué et à ses annotations.",
+  "test_sha256": "71cecacdf6fcadb1b36ac255c91563ce0fb8d6ab29baba4e154249254cdd5b57",
+  "model_metadata": {
+    "format": 1,
+    "source": "CSV utilisateur ; voir data/README.md pour la provenance",
+    "n_train": 160,
+    "n_validation": 32,
+    "train_sha256": "1b7cde4a32b9288927d855d9dc1a26171eeea2c109bec9e3548b3542d10be7f2",
+    "validation_sha256": "7fece5877f4941f401c6d518da908ff4e60f8ee2783d89cb3779c88691ee2408",
+    "classes": [
+      "acces",
+      "logiciel",
+      "materiel",
+      "reseau"
+    ]
+  }
+}

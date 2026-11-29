@@ -1,6 +1,10 @@
 # Évaluation et limites mesurées
 
+<<<<<<< HEAD
 Mesures produites localement par `ticket train`, `ticket evaluate`, `python src/courbe_seuil.py` et `python src/mesurer.py`, le 11 novembre 2026. Le code est exécuté, les données sont **simulées** ; aucune validation sur données métier réelles n’est revendiquée.
+=======
+Mesures produites localement par `ticket train`, `ticket evaluate`, `python src/courbe_seuil.py` et `python src/mesurer.py`, le 11 novembre 2026. Le protocole ci-dessous décrit le test simulé. Le test externe du 29 novembre 2026 figure après ses résultats.
+>>>>>>> 8192092 (added new file)
 
 ## Protocole
 
@@ -32,6 +36,23 @@ La matrice de confusion utilise l’ordre `['acces', 'logiciel', 'materiel', 're
 | materiel | 0 | 1 | 9 | 0 |
 | reseau | 0 | 0 | 0 | 10 |
 
+<<<<<<< HEAD
+=======
+## Test externe sur 100 demandes réelles
+
+Les descriptions ont été adaptées en français et annotées selon les catégories TicketAssist. L’échantillon public a servi uniquement à l’évaluation. [Provenance, sélection et attribution](../data/reel/README.md)
+
+| Mesure au seuil 0,45 | Résultat |
+| --- | --- |
+| Exactitude brute | 52 / 100 |
+| F1 macro brut | 0,504 |
+| Propositions au seuil | 38 / 100 |
+| Propositions correctes au seuil | 24 / 38 |
+| Abstentions | 62 / 100 |
+
+Les résultats montrent un écart avec le test simulé et justifient le maintien de la revue humaine. Les chiffres dépendent de la sélection, des adaptations françaises et des annotations locales. [Résultats par classe et matrice de confusion](../models/metrics_reel.json)
+
+>>>>>>> 8192092 (added new file)
 ## Deux cas qui illustrent les limites
 
 - « Le moniteur affiche des lignes verticales même sans application. » : attendu matériel, prédit logiciel, confiance 0,551 ; le seuil ne refuse pas cette erreur. C’est l’une des raisons pour lesquelles la validation humaine est obligatoire.
@@ -51,4 +72,8 @@ La classification utilise uniquement la description ; les titres pédagogiques m
 
 ## Critères encore externes
 
+<<<<<<< HEAD
 Obtenir et anonymiser un échantillon réel, faire relire les annotations, mesurer sur un test indépendant, valider la matrice et le seuil avec un service support. Les résultats ne sont pas une certification de production.
+=======
+Faire relire les annotations du test externe, confirmer son acceptation auprès de l’encadrant et valider la matrice et le seuil avec un service support. Les résultats ne sont pas une certification de production.
+>>>>>>> 8192092 (added new file)

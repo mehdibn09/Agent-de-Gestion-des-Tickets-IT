@@ -1,5 +1,9 @@
 [build-system]
+<<<<<<< HEAD
 requires = ["setuptools>=68"]
+=======
+requires = ["setuptools>=77"]
+>>>>>>> 8192092 (added new file)
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +11,11 @@ name = "ticket-assist"
 version = "1.0.0"
 description = "Agent de qualification, validation humaine et suivi des tickets IT"
 readme = "README.md"
+<<<<<<< HEAD
+=======
+license = "MIT"
+license-files = ["LICENSE"]
+>>>>>>> 8192092 (added new file)
 requires-python = ">=3.11,<3.13"
 authors = [{name = "Mehdi Benjelloun"}, {name = "Oussama Kamil"}]
 dependencies = [

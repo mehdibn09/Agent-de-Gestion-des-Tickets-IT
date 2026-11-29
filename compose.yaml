@@ -6,7 +6,11 @@ services:
       TICKET_DB: /app/var/tickets.sqlite3
       TICKET_MODEL: /app/models/tickets.joblib
     ports:
+<<<<<<< HEAD
       - "127.0.0.1:8000:8000"
+=======
+      - "127.0.0.1:18003:8000"
+>>>>>>> 8192092 (added new file)
     volumes:
       - tickets:/app/var
     healthcheck:
@@ -21,7 +25,11 @@ services:
       TICKET_API_URL: http://api:8000
       STREAMLIT_SERVER_ADDRESS: 0.0.0.0
     ports:
+<<<<<<< HEAD
       - "127.0.0.1:8501:8501"
+=======
+      - "127.0.0.1:18503:8501"
+>>>>>>> 8192092 (added new file)
     depends_on:
       api:
         condition: service_healthy

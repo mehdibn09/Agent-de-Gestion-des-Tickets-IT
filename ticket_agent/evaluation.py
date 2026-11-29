@@ -27,4 +27,8 @@ def evaluer(classifier: Classifier, rows: list[dict[str, str]]) -> dict[str, Any
             "classes": list(CATEGORIES), "matrice_confusion": confusion_matrix(expected, predicted, labels=list(CATEGORIES)).tolist(),
             "par_classe": classification_report(expected, predicted, labels=list(CATEGORIES), output_dict=True, zero_division=0),
             "par_longueur": groupes,
+<<<<<<< HEAD
             "limite": "Corpus de démonstration simulé ; aucune performance sur tickets réels n’est établie."}
+=======
+            "limite": "Résultats propres au corpus évalué et à ses annotations."}
+>>>>>>> 8192092 (added new file)

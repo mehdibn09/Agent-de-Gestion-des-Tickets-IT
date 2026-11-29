@@ -18,7 +18,11 @@ Réparation autonome, décisions sur les personnes, production critique, diagnos
 
 ## Performances mesurées
 
+<<<<<<< HEAD
 Sur 40 cas de test simulés : F1 macro 0.975, exactitude brute 0.975, couverture 0.975, exactitude acceptée 0.974. Au seuil 0,45, 8/12 demandes hors domaine sont refusées. Ces résultats restreints ne valident pas la généralisation métier.
+=======
+Sur 40 cas de test simulés : F1 macro 0.975, exactitude brute 0.975, couverture 0.975, exactitude acceptée 0.974. Au seuil 0,45, 8/12 demandes hors domaine sont refusées. Sur 100 demandes réelles adaptées en français, l’exactitude brute est de 52 % et la couverture au seuil de 0,45 tombe à 38 %. L’exactitude parmi les propositions est de 63,2 %. Les annotations locales restent à relire. [Protocole et résultats](evaluation.md)
+>>>>>>> 8192092 (added new file)
 
 ## Limites connues
 

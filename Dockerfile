@@ -1,6 +1,10 @@
 FROM python:3.11-slim
 WORKDIR /app
+<<<<<<< HEAD
 COPY pyproject.toml README.md ./
+=======
+COPY pyproject.toml README.md LICENSE ./
+>>>>>>> 8192092 (added new file)
 COPY ticket_agent ./ticket_agent
 COPY api ./api
 COPY ui ./ui

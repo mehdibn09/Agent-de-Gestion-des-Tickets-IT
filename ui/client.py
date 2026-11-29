@@ -1,6 +1,9 @@
 """Client HTTP unique, sans lecture du modèle ni de la base."""
 from typing import Any
+<<<<<<< HEAD
 from urllib.parse import urlparse
+=======
+>>>>>>> 8192092 (added new file)
 
 import httpx
 
@@ -13,10 +16,21 @@ class ApiError(Exception):
 
 class Client:
     def __init__(self, url: str, key: str, transport: httpx.BaseTransport | None = None):
+<<<<<<< HEAD
         parsed = urlparse(url)
         if parsed.scheme not in {"http", "https"} or not parsed.netloc or parsed.username or parsed.password:
             raise ValueError("URL HTTP(S) de l’API invalide")
         self.url, self.key, self.transport = url.rstrip("/"), key, transport
+=======
+        try:
+            parsed = httpx.URL(url.strip())
+        except httpx.InvalidURL as exc:
+            raise ValueError("URL HTTP(S) de l’API invalide") from exc
+        if (parsed.scheme not in {"http", "https"} or not parsed.host or parsed.userinfo
+                or parsed.query or parsed.fragment or (parsed.port is not None and not 1 <= parsed.port <= 65535)):
+            raise ValueError("URL HTTP(S) de l’API invalide")
+        self.url, self.key, self.transport = str(parsed).rstrip("/"), key, transport
+>>>>>>> 8192092 (added new file)
 
     def request(self, method: str, route: str, payload: dict[str, Any] | None = None,
                 params: dict[str, Any] | None = None) -> dict[str, Any]:

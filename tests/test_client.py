@@ -20,7 +20,13 @@ def test_transport_et_contrats():
     assert calls[3].url.params["offset"] == "20"
 
 
+<<<<<<< HEAD
 @pytest.mark.parametrize("url", ["file:///tmp/a", "ftp://serveur", "http://user:pass@serveur", "invalide"])
+=======
+@pytest.mark.parametrize("url", ["file:///tmp/a", "ftp://serveur", "http://user:pass@serveur", "invalide",
+    "http://127.0.0.1:abc", "http://localhost:65536", "http://localhost:0", "http://:8000",
+    "http://localhost?x=y", "http://localhost#section"])
+>>>>>>> 8192092 (added new file)
 def test_url_invalide(url):
     with pytest.raises(ValueError):
         Client(url, "")

@@ -4,7 +4,11 @@
 
 Cette archive contient un projet autonome. Le dossier avec `pyproject.toml`, `README.md`, `ticket_agent`, `api`, `ui`, `tests`, `data`, `docs`, `scripts` et `.github` forme la racine du dépôt. Ne pas mélanger ses tests avec ceux de l’ancienne application Sentiment-app ; lire MIGRATION.md.
 
+<<<<<<< HEAD
 Le ZIP exclut `.venv`, `.env`, le modèle binaire, la base SQLite, les caches et les distributions. Le modèle est reconstruit avec `ticket train`. Les métriques JSON/CSV sont incluses pour rendre l’évaluation vérifiable.
+=======
+Une archive de remise doit exclure `.venv`, `.env`, le modèle binaire, la base SQLite, les caches et les distributions. Le modèle est reconstruit avec `ticket train`. Les métriques JSON/CSV sont incluses pour rendre l’évaluation vérifiable.
+>>>>>>> 8192092 (added new file)
 
 ## Démarrage Windows
 
@@ -44,4 +48,8 @@ Conserver le fichier SQLite `var/tickets.sqlite3` et son historique hors Git. Po
 
 ## Limites de validation
 
+<<<<<<< HEAD
 Les tests locaux et le contrôle des distributions sont documentés dans docs/validation-locale.txt. Windows, Docker et la CI distante ne sont pas déclarés exécutés depuis cet environnement. « Projet complet » désigne le périmètre pédagogique documenté, pas une garantie d’absence de défaut dans tous les environnements.
+=======
+Les tests locaux et le contrôle des distributions sont documentés dans docs/validation-locale.txt. Consulter la note de recette datée pour les contrôles Windows et Docker. La CI distante reste à vérifier après dépôt des fichiers dans GitHub. « Projet complet » désigne le périmètre pédagogique documenté, pas une garantie d’absence de défaut dans tous les environnements.
+>>>>>>> 8192092 (added new file)
