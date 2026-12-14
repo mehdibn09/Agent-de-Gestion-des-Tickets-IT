@@ -4,6 +4,8 @@ TicketAssist aide un service support à qualifier ses demandes. À partir de la 
 
 **Projet n° 10 · Support et ITSM · Mehdi Benjelloun et Oussama Kamil · Licence MIT**
 
+**Pour l’encadrant** · [Voir la démonstration en images](#captures-décran) · [Suivre le scénario de démonstration](#parcours-de-démonstration)
+
 ## Démarrer avec Docker
 
 Depuis le dossier qui contient `compose.yaml` :
@@ -64,68 +66,57 @@ stateDiagram-v2
 
 ## Captures d’écran
 
-Les captures ont été prises sur la version de démonstration testée, avec des tickets fictifs.
+Parcours exécutés dans le navigateur sur la version de démonstration testée, avec des tickets fictifs. Les captures ci-dessous sont toutes visibles directement dans le README.
 
-### Connexion et création
+### Aperçu du site et analyse d’une panne
 
-La barre latérale indique l’état de l’API. Le formulaire permet de saisir le titre et la description, de choisir l’impact et l’urgence, puis d’analyser la demande ou de créer le ticket.
-
-![Écran de connexion, formulaire de création et légende des priorités](docs/screenshots/01-connexion-et-creation.png)
-
-<details>
-<summary>Choix de l’impact et de l’urgence</summary>
-
-| Impact | Urgence |
+| Formulaire de création | Panne Wi-Fi, priorité P1 |
 | --- | --- |
-| ![Menu Impact avec les choix Individuel, Équipe et Organisation](docs/screenshots/02-choix-impact.png) | ![Menu Urgence avec les choix Faible, Normale et Critique](docs/screenshots/03-choix-urgence.png) |
+| ![Connexion, formulaire et légende P1 à P4](docs/screenshots/01-connexion-et-creation.png) | ![Panne Wi-Fi analysée avec catégorie Réseau, équipe Réseaux et signalement P1](docs/screenshots/04-analyse-et-escalade.png) |
 
-</details>
+### Trois exemples de qualification
 
-<details>
-<summary>Analyse, signalement d’escalade et confirmation de création</summary>
+| Compte verrouillé | Clavier défectueux |
+| --- | --- |
+| ![Compte verrouillé classé Accès, priorité P4 et équipe Gestion des accès](docs/screenshots/13-exemple-acces-p4.png) | ![Clavier défectueux classé Matériel, priorité P3 et équipe Support poste](docs/screenshots/14-exemple-materiel-p3.png) |
 
-L’exemple Wi-Fi affiche la catégorie, le score, l’équipe, la première réponse et le signalement P1. Après création, l’interface affiche l’identifiant du ticket à valider.
+Une question sur la météo illustre le cas où l’agent s’abstient. L’écran affiche **À qualifier**, propose **Support N1** et signale la demande pour revue.
 
-![Résultat de l’analyse d’une panne Wi-Fi avec priorité P1 et signalement](docs/screenshots/04-analyse-et-escalade.png)
+![Demande hors domaine, abstention et orientation vers Support N1](docs/screenshots/15-exemple-abstention.png)
 
-![Confirmation de création avec identifiant du ticket et statut À valider](docs/screenshots/05-ticket-cree.png)
+### Saisie et enregistrement
 
-</details>
+| Options d’impact | Options d’urgence |
+| --- | --- |
+| ![Choix Individuel, Équipe et Organisation](docs/screenshots/02-choix-impact.png) | ![Choix Faible, Normale et Critique](docs/screenshots/03-choix-urgence.png) |
 
-### Suivi et validation
+![Confirmation de création avec un identifiant et le statut À valider](docs/screenshots/05-ticket-cree.png)
 
-La file permet de filtrer les tickets par statut, de changer de page, d’actualiser la liste et d’ouvrir un ticket par son identifiant. Le panneau dépliable présente la répartition des statuts sur la page.
+### File des tickets et filtres
 
-![File des tickets, menu des statuts, pagination et graphique](docs/screenshots/06-file-filtres-et-statuts.png)
+| File avec trois tickets à des statuts différents | Options du filtre de statut |
+| --- | --- |
+| ![Trois tickets À valider, En cours et Résolu, avec le graphique de répartition](docs/screenshots/16-file-avec-trois-statuts.png) | ![Filtre de statut, pagination et actualisation de la liste](docs/screenshots/06-file-filtres-et-statuts.png) |
 
-<details>
-<summary>Valider la catégorie et prendre le ticket en charge</summary>
+### Validation, résolution et réouverture
 
-![Sélection de la catégorie confirmée avant validation](docs/screenshots/07-validation-de-la-categorie.png)
+| Confirmation de la catégorie | Démarrage du traitement |
+| --- | --- |
+| ![Sélection de la catégorie par l’administrateur](docs/screenshots/07-validation-de-la-categorie.png) | ![Ticket au statut Nouveau et bouton de prise en charge](docs/screenshots/08-prise-en-charge.png) |
 
-![Détail du ticket Nouveau et action de démarrage](docs/screenshots/08-prise-en-charge.png)
+| Saisie du compte rendu | Ticket résolu et historique |
+| --- | --- |
+| ![Compte rendu saisi avant validation de la résolution](docs/screenshots/09-compte-rendu-de-resolution.png) | ![Ticket résolu avec historique et bouton de réouverture](docs/screenshots/10-historique-et-reouverture.png) |
 
-</details>
+Après avoir appliqué l’action **Rouvrir**, le ticket repasse **En cours**. L’historique conserve la résolution précédente et ajoute l’événement de réouverture.
 
-<details>
-<summary>Résoudre, consulter l’historique et rouvrir</summary>
+![Ticket revenu au statut En cours avec la ligne Réouverture dans son historique](docs/screenshots/17-ticket-reouvert-et-historique.png)
 
-![Formulaire de saisie du compte rendu avant résolution](docs/screenshots/09-compte-rendu-de-resolution.png)
+### Guide et documentation de l’API
 
-![Ticket résolu, historique des actions et bouton de réouverture](docs/screenshots/10-historique-et-reouverture.png)
-
-</details>
-
-### Guide et documentation API
-
-<details>
-<summary>Guide intégré et interface Swagger</summary>
-
-![Onglet Guide avec le cycle de traitement et la lecture d’une analyse](docs/screenshots/11-guide.png)
-
-![Documentation Swagger de l’API TicketAssist](docs/screenshots/12-documentation-api.png)
-
-</details>
+| Guide intégré | Documentation interactive Swagger |
+| --- | --- |
+| ![Guide présentant le cycle de traitement et la lecture d’une analyse](docs/screenshots/11-guide.png) | ![Routes FastAPI permettant d’analyser, créer, lire et modifier les tickets](docs/screenshots/12-documentation-api.png) |
 
 ## Couverture du cahier des charges
 
